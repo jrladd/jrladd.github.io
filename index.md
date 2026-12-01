@@ -19,7 +19,7 @@ I'm an active member of several long-running computational humanities projects a
 
 [***Working with Local LLMs (On Your Own Computer!).*** With Melanie Walsh and the *AI for Humanists* team, a tutorial for humanists who want to use large language models to complete research tasks on their own computers. Local LLMs promote greater privacy and sustainability for humanities AI research.](https://colab.research.google.com/drive/1V09aQmReB1iMDuTLIWArWODGbHlOK-kQ?usp=sharing)
 
-![A screenshot of the Colab notebook for the tutorial, showing how to create document embeddigns from lines of poetry.](images/ollama.png)
+![A screenshot of the Colab notebook for the tutorial, showing how to create document embeddings from lines of poetry.](images/ollama.png)
 
 [***Imaginative Networks: Tracing Connections Among Early Modern Book Dedications.*** An article for the Journal of Cultural Analytics that uses bibliographic network analysis to help understand the history of early modern print culture.](https://culturalanalytics.org/article/21993-imaginative-networks-tracing-connec-tions-among-early-modern-book-dedi-cations)
 
